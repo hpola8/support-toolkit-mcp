@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: support-toolkit-mcp
+  ai:
+    mcp:
+      server:
+        name: support-toolkit-mcp
+        version: 0.1.0
+        # Streamable HTTP is the current recommended transport (the older
+        # SSE-only transport is being sunset by major MCP clients in 2026).
+        instructions: >
+          A demo customer-support toolkit. Provides tools to look up order
+          status, search a small knowledge base, and escalate unresolved
+          issues to a human agent.
+
+logging:
+  level:
+    com.harshitha.supporttoolkit: INFO
