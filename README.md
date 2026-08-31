@@ -4,9 +4,8 @@ A Java / Spring Boot **MCP (Model Context Protocol)** server exposing a small,
 invented customer-support domain as tools an AI agent - Claude Desktop, Claude
 Code, or any other MCP client - can call directly.
 
-This is a personal portfolio project. It uses entirely synthetic seed data and
-an invented domain; it has no relationship to any employer's product, data,
-or business logic.
+Uses entirely synthetic seed data and an invented domain, built independently
+as a portfolio project.
 
 ## Why this project, and not just a chatbot
 
